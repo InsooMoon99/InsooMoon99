@@ -7,6 +7,6 @@
 <a href="https://insoomoon99.github.io/projects/push/"><img src="./assets/mini_push.png" width="24%" alt="PUSH!!"></a>
 <a href="https://insoomoon99.github.io/projects/rpg/"><img src="./assets/mini_rpg.png" width="24%" alt="Unreal RPG"></a>
 
-[YouTube](https://www.youtube.com/@%EB%AC%B8%EC%9D%B8%EC%88%98-i3t/playlists) &nbsp;·&nbsp; [insoo9322@gmail.com](mailto:insoo9322@gmail.com)
+[YouTube](https://www.youtube.com/@%EB%AC%B8%EC%9D%B8%EC%88%98-i3t/playlists)
 
 </div>
